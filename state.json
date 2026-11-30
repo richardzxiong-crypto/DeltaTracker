@@ -1,8 +1,8 @@
 {
  "last_heartbeat": "2026-11-29T21:49:18.977461+00:00",
- "runs": 1,
- "posts": 6,
- "sales": 0,
+ "runs": 2,
+ "posts": 23,
+ "sales": 1,
  "feed_failures": {},
  "feeds_seeded": [
   "https://frequentmiler.com/feed/",
